@@ -1,1 +1,0 @@
-# yossy-kun.github.io
