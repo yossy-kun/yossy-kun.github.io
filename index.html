@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YOSSY Garage</title>
+  <meta name="description" content="YOSSY Garage: はじプロのゲームや曲などの作品を紹介するYOSSYくんのWebサイトです。">
+  <!-- シェア用カード(OGP): og:image は公開URLを含む絶対URLにする(公開先が変わったらここを直す) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="YOSSY Garage">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="YOSSY Garage">
+  <meta property="og:description" content="YOSSY Garage: はじプロのゲームや曲などの作品を紹介するYOSSYくんのWebサイトです。">
+  <meta property="og:image" content="https://yossy-kun.github.io/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="YOSSY Garage">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/analytics.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-title" href="index.html">YOSSY Garage</a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="works.html">Works</a>
+        <a href="about.html">About</a>
+        <a href="terms.html">楽曲規約</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h1>YOSSY Garage</h1>
+      <p>
+        ここはYOSSYくんのWebサイトです。
+        このサイトでは、作った曲やはじプロのゲームなどの作品を紹介しています。
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>最新の作品</h2>
+      <div id="top-latest" class="work-grid"><p class="notice">読み込み中…</p></div>
+    </section>
+
+    <section class="section">
+      <h2>作品一覧</h2>
+      <div id="top-genres" class="genre-grid"><p class="notice">読み込み中…</p></div>
+      <a class="more-link" href="works.html">すべての作品を見る &rarr;</a>
+    </section>
+
+    <section class="section">
+      <h2>ページ</h2>
+      <div class="card-grid">
+        <a class="card" href="about.html">
+          <h3>About</h3>
+          <p>このサイトについての詳細です。</p>
+        </a>
+        <a class="card" href="terms.html">
+          <h3>楽曲規約</h3>
+          <p>楽曲の利用規約です。BGMをご利用の前にご確認ください。</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>リンク集</h2>
+      <ul class="link-list">
+        <li><a data-icon="x" href="https://x.com/yossy_kun_" target="_blank" rel="noopener noreferrer"><span>X (本垢)</span><small>メインのXアカウント</small></a></li>
+        <li><a data-icon="x" href="https://x.com/music_yossy" target="_blank" rel="noopener noreferrer"><span>X (作曲垢)</span><small>作曲用のXアカウント</small></a></li>
+        <li><a data-icon="youtube" href="https://youtube.com/@yossy-kun" target="_blank" rel="noopener noreferrer"><span>YouTube (はじプロ)</span><small>はじプロ関連を投稿するYouTubeチャンネル</small></a></li>
+        <li><a data-icon="youtube" href="https://youtube.com/@music_yossy" target="_blank" rel="noopener noreferrer"><span>YouTube (作曲)</span><small>作った曲を投稿するYouTubeチャンネル</small></a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="site-counter" id="site-counter" hidden>アクセスカウンター <span id="visitor-count"></span></p>
+      <small>&copy; 2026 YOSSY Garage</small>
+    </div>
+  </footer>
+
+  <script src="js/works.js"></script>
+  <script src="js/icons.js"></script>
+</body>
+</html>

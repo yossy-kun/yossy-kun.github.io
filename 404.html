@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ページが見つかりません | YOSSY Garage</title>
+  <meta name="robots" content="noindex">
+  <!-- 404ページは、存在しないどんなURL(例: /abc/def/)でも表示される。
+       そのため、css/ や js/ やリンクの場所が迷子にならないように、サイトの入口の場所を最初に指定する。 -->
+  <script>
+    // ★ 公開のしかたに合わせて、ここだけ書き換える
+    //   独自ドメイン、または「ユーザー名.github.io」というリポジトリで公開する → "/"
+    //   「ユーザー名.github.io/リポジトリ名/」の形で公開する → "/リポジトリ名/"
+    var SITE_ROOT = "/";
+    var base = document.createElement("base");
+    base.href = SITE_ROOT;
+    document.head.insertBefore(base, document.head.firstChild);
+  </script>
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/analytics.js" data-path="/404"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-title" href="index.html">YOSSY Garage</a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">Home</a>
+        <a href="works.html">Works</a>
+        <a href="about.html">About</a>
+        <a href="terms.html">楽曲規約</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="not-found">
+      <p class="not-found-code">404</p>
+      <h1 class="not-found-title">ページが見つかりません</h1>
+      <p class="muted">URLが間違っているか、ページが移動・削除された可能性があります。</p>
+      <div class="not-found-actions">
+        <a class="more-btn" href="index.html">トップページへ</a>
+        <a class="more-btn" href="works.html">作品一覧へ</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; 2026 YOSSY Garage</small>
+    </div>
+  </footer>
+
+</body>
+</html>

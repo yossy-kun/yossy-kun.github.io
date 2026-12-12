@@ -1,0 +1,1623 @@
+[
+  {
+    "id": "gbg01",
+    "title": "SFC マリオサーキット4　Ver.2.3",
+    "type": "gbg",
+    "date": "2022/09/17",
+    "thumbnail": "assets/img/gbg01-1.webp",
+    "summary": "SFC マリオサーキット4をはじプロで再現",
+    "description": "スーパーファミコンのマリオカートのマリオサーキット4を再現しました。\n初めてはじプロで公開した作品です。",
+    "info": {
+      "ゲームID": "G 005 V8H 7FH",
+      "ノードン数": "498 / 512",
+      "ワイヤー数": "606 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート","再現", "SFC"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg01-1.webp" },
+      { "type": "image", "src": "assets/img/gbg01-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg02",
+    "title": "ストップウォッチ",
+    "type": "gbg",
+    "date": "2022/09/23",
+    "thumbnail": "assets/img/gbg02-1.webp",
+    "summary": "シンプルなストップウォッチ",
+    "description": "時間を測れるシンプルなストップウォッチです。\n Aボタンで開始・停止、Bボタンでリセット、Yボタンで背景色の切り替えができます。",
+    "info": {
+      "ゲームID": "G 001 FF9 XMG",
+      "ノードン数": "66 / 512",
+      "ワイヤー数": "61 / 1024"
+    },
+    "tags": ["はじプロ", "ツール"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg02-1.webp" },
+      { "type": "image", "src": "assets/img/gbg02-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg03",
+    "title": "ビーチサーキット1　Ver.1.1",
+    "type": "gbg",
+    "date": "2022/09/23",
+    "thumbnail": "assets/img/gbg03-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルで作ったマリオカートコースです。",
+    "info": {
+      "ゲームID": "G 008 0NV BHB",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "701 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート","再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg03-1.webp" },
+      { "type": "image", "src": "assets/img/gbg03-2.webp" },
+      { "type": "image", "src": "assets/img/gbg03-3.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg04",
+    "title": "ビーチサーキット2　Ver.1.3",
+    "type": "gbg",
+    "date": "2022/09/23",
+    "thumbnail": "assets/img/gbg04-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルで作ったマリオカートコースです。",
+    "info": {
+      "ゲームID": "G 002 BT0 V3R",
+      "ノードン数": "509 / 512",
+      "ワイヤー数": "673 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート","再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg04-1.webp" },
+      { "type": "image", "src": "assets/img/gbg04-2.webp" },
+      { "type": "image", "src": "assets/img/gbg04-3.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg05",
+    "title": "3Dアスレチック!!",
+    "type": "gbg",
+    "date": "2022/10/08",
+    "thumbnail": "assets/img/gbg05-1.webp",
+    "summary": "ナビつきレッスンで作ったゲーム",
+    "description": "ナビつきレッスンのレッスン7「3Dアスレチックワールド」で最初に作ったゲームです。",
+    "info": {
+      "ゲームID": "G 006 NLY 465",
+      "ノードン数": "104 / 512",
+      "ワイヤー数": "65 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg05-1.webp" },
+      { "type": "image", "src": "assets/img/gbg05-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg06",
+    "title": "ワイヤーアート",
+    "type": "gbg",
+    "date": "2022/10/08",
+    "thumbnail": "assets/img/gbg06-1.webp",
+    "summary": "プログラム画面のワイヤーを見て楽しむ作品",
+    "description": "プログラム画面のワイヤーを見て楽しむ作品です。\nズームインしたりズームアウトしたりして見ると、模様が変化します。",
+    "info": {
+      "ゲームID": "G 001 Y3G CV5",
+      "ノードン数": "252 / 512",
+      "ワイヤー数": "689 / 1024"
+    },
+    "tags": ["はじプロ", "鑑賞作品"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg06-1.webp" },
+      { "type": "image", "src": "assets/img/gbg06-2.webp" },
+      { "type": "image", "src": "assets/img/gbg06-3.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg07",
+    "title": "よけゲー",
+    "type": "gbg",
+    "date": "2022/10/09",
+    "thumbnail": "assets/img/gbg07-1.webp",
+    "summary": "落ちてくるモノを避けるゲーム",
+    "description": "上からブロックが降ってくるので、避けよう！ 落ちるスピードは段々速くなります。",
+    "info": {
+      "ゲームID": "G 004 0KX 5J2",
+      "ノードン数": "315 / 512",
+      "ワイヤー数": "415 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg07-1.webp" },
+      { "type": "image", "src": "assets/img/gbg07-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg08",
+    "title": "GBA スノーランド",
+    "type": "gbg",
+    "date": "2022/10/16",
+    "thumbnail": "assets/img/gbg08-1.webp",
+    "summary": "GBA スノーランドを再現",
+    "description": "GBAのスノーランド風なコースを作ってみました。",
+    "info": {
+      "ゲームID": "G 000 G5D D2N",
+      "ノードン数": "485 / 512",
+      "ワイヤー数": "628 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "GBA"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg08-1.webp" },
+      { "type": "image", "src": "assets/img/gbg08-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg09",
+    "title": "れんだパンチでこわせ",
+    "type": "gbg",
+    "date": "2022/10/23",
+    "thumbnail": "assets/img/gbg09-1.webp",
+    "summary": "連打で箱を壊すゲーム",
+    "description": "ハコを60回パンチして、誰よりも早く箱を壊そう！4人プレイまで対応。コンピューターの強さも変えられます。",
+    "info": {
+      "ゲームID": "G 004 N45 93B",
+      "ノードン数": "299 / 512",
+      "ワイヤー数": "379 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg09-1.webp" },
+      { "type": "image", "src": "assets/img/gbg09-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg10",
+    "title": "変な形",
+    "type": "gbg",
+    "date": "2022/11/12",
+    "thumbnail": "assets/img/gbg10-1.webp",
+    "summary": "のばせるモノバグでできた変な形",
+    "description": "のばせるモノのバグを使ってできた、歪んだ変な形を見れます。",
+    "info": {
+      "ゲームID": "G 006 340 HXB",
+      "ノードン数": "23 / 512",
+      "ワイヤー数": "13 / 1024"
+    },
+    "tags": ["はじプロ", "バグ"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg10-1.webp" },
+      { "type": "image", "src": "assets/img/gbg10-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg11",
+    "title": "タイムアタックアスレチック!!",
+    "type": "gbg",
+    "date": "2022/11/20",
+    "thumbnail": "assets/img/gbg11-1.webp",
+    "summary": "できるだけ早く上まで目指すアスレチック",
+    "description": "上までできるだけ早く上ろう!!",
+    "info": {
+      "ゲームID": "G 002 NJ8 0WH",
+      "ノードン数": "124 / 512",
+      "ワイヤー数": "78 / 1024"
+    },
+    "tags": ["はじプロ", "アスレチック"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg11-1.webp" },
+      { "type": "image", "src": "assets/img/gbg11-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg12",
+    "title": "スカイキャッスル",
+    "type": "gbg",
+    "date": "2022/11/27",
+    "thumbnail": "assets/img/gbg12-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルで作ったマリオカートコースです。",
+    "info": {
+      "ゲームID": "G 001 BHP XBB",
+      "ノードン数": "506 / 512",
+      "ワイヤー数": "734 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg12-1.webp" },
+      { "type": "image", "src": "assets/img/gbg12-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg13",
+    "title": "スーパーマリオブラザーズ 水中BGM",
+    "type": "gbg",
+    "date": "2022/12/04",
+    "thumbnail": "assets/img/gbg13-1.webp",
+    "summary": "水中BGMを再現",
+    "description": "スーパーマリオブラザーズの水中BGMを作りました。",
+    "info": {
+      "ゲームID": "G 003 66D LF6",
+      "ノードン数": "218 / 512",
+      "ワイヤー数": "258 / 1024"
+    },
+    "tags": ["はじプロ", "マリオ", "再現", "BGM"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg13-1.webp" },
+      { "type": "image", "src": "assets/img/gbg13-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg14",
+    "title": "キャッチ!!リンゴ!!",
+    "type": "gbg",
+    "date": "2022/12/11",
+    "thumbnail": "assets/img/gbg14-1.webp",
+    "summary": "空中のリンゴをキャッチするゲーム",
+    "description": "トランポリンでジャンプして空中にあるリンゴを15個取ろう！\nベストタイムを目指せ！",
+    "info": {
+      "ゲームID": "G 006 33X KKD",
+      "ノードン数": "154 / 512",
+      "ワイヤー数": "146 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg14-1.webp" },
+      { "type": "image", "src": "assets/img/gbg14-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg15",
+    "title": "めちゃくちゃ処理が重い(数字は秒)",
+    "type": "gbg",
+    "date": "2022/12/17",
+    "thumbnail": "assets/img/gbg15-1.webp",
+    "summary": "処理落ちのテスト",
+    "description": "モノ発射(100コ)を二つ重ねたり、2Dマーカーを500個ぐらい置いたりして、処理落ちさせました。\nSwitch2でも重くなります。",
+    "info": {
+      "ゲームID": "G 004 WYX 1JW",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "5 / 1024"
+    },
+    "tags": ["はじプロ", "処理落ち"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg15-1.webp" },
+      { "type": "image", "src": "assets/img/gbg15-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg16",
+    "title": "GBA リボンロード",
+    "type": "gbg",
+    "date": "2022/12/18",
+    "thumbnail": "assets/img/gbg16-1.webp",
+    "summary": "GBA リボンロードを再現",
+    "description": "GBAリボンロードを再現しました。ドリフト、ミニターボ、ロケットスタートできます！",
+
+    "info": {
+      "ゲームID": "G 002 033 DWC",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "669 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "GBA"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg16-1.webp" },
+      { "type": "image", "src": "assets/img/gbg16-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg17",
+    "title": "ジャンプと壁キックができない足場のしくみ",
+    "type": "gbg",
+    "date": "2022/12/24",
+    "thumbnail": "assets/img/gbg17-1.webp",
+    "summary": "ジャンプと壁キックができない足場の作り方解説",
+    "description": "「ワールドでモノがこわれる速度」を大きくし、それより小さい速度の状態で「こわれる」がオンのヒトが「こわす」がオンのモノに触れていると、通常できるはずのジャンプと壁キックがそのモノでできなくなります。",
+
+    "info": {
+      "ゲームID": "G 004 N41 V28",
+      "ノードン数": "14 / 512",
+      "ワイヤー数": "2 / 1024"
+    },
+    "tags": ["はじプロ", "しくみ解説"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg17-1.webp" },
+      { "type": "image", "src": "assets/img/gbg17-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg18",
+    "title": "GBG ビーチサーキット1RX",
+    "type": "gbg",
+    "date": "2022/12/25",
+    "thumbnail": "assets/img/gbg18-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルで作ったマリオカートコースです。ドリフト、ミニターボ、ロケットスタートできます！",
+
+    "info": {
+      "ゲームID": "G 000 89H LHJ",
+      "ノードン数": "457 / 512",
+      "ワイヤー数": "599 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg18-1.webp" },
+      { "type": "image", "src": "assets/img/gbg18-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg19",
+    "title": "GBG とうふランド",
+    "type": "gbg",
+    "date": "2023/01/02",
+    "thumbnail": "assets/img/gbg19-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルで作ったマリオカートコースです。ドリフト、ミニターボ、ロケットスタートできます！",
+
+    "info": {
+      "ゲームID": "G 004 K65 PHD",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "573 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg19-1.webp" },
+      { "type": "image", "src": "assets/img/gbg19-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg20",
+    "title": "クルマサンプル　Ver1.1",
+    "type": "gbg",
+    "date": "2023/01/03",
+    "thumbnail": "assets/img/gbg20-1.webp",
+    "summary": "シンプルなマリオカートのテンプレート",
+    "description": "クルマノードンを使ったマリオカート再現のサンプルです。ドリフト、ミニターボ、ロケットスタートできます！",
+
+    "info": {
+      "ゲームID": "G 006 NM6 K10",
+      "ノードン数": "90 / 512",
+      "ワイヤー数": "131 / 1024"
+    },
+    "tags": ["はじプロ", "マリオカート", "再現", "テンプレート"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg20-1.webp" },
+      { "type": "image", "src": "assets/img/gbg20-2.webp" },
+      { "type": "image", "src": "assets/img/gbg20-3.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg21",
+    "title": "スーパーマリオブラザーズ3 地上 BGM",
+    "type": "gbg",
+    "date": "2023/01/15",
+    "thumbnail": "assets/img/gbg21-1.webp",
+    "summary": "地上BGMを再現",
+    "description": "スーパーマリオブラザーズ3の地上BGMを作りました。",
+
+    "info": {
+      "ゲームID": "G 005 X79 R08",
+      "ノードン数": "220 / 512",
+      "ワイヤー数": "416 / 1024"
+    },
+    "tags": ["はじプロ", "マリオ", "再現", "BGM"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg21-1.webp" },
+      { "type": "image", "src": "assets/img/gbg21-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg22",
+    "title": "マグロシューティング",
+    "type": "gbg",
+    "date": "2023/02/12",
+    "thumbnail": "assets/img/gbg22-1.webp",
+    "summary": "マグロがせまってくる球を打つゲーム",
+    "description": "せまってくる球を打とう！\n壊した数によってランクが上がるよ！",
+
+    "info": {
+      "ゲームID": "G 000 7B7 1V8",
+      "ノードン数": "259 / 512",
+      "ワイヤー数": "343 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "シューティング"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg22-1.webp" },
+      { "type": "image", "src": "assets/img/gbg22-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg23",
+    "title": "CTGP キノコピークス",
+    "type": "gbg",
+    "date": "2023/02/19",
+    "thumbnail": "assets/img/gbg23-1.webp",
+    "summary": "CTGPのキノコピークスを再現",
+    "description": "キノコピークスを再現しました。ドリフト、ミニターボ、ロケットスタート、ジャンプアクション、スピンターンできます！",
+
+    "info": {
+      "ゲームID": "G 000 VW1 BH1",
+      "ノードン数": "504 / 512",
+      "ワイヤー数": "719 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "CT"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg23-1.webp" },
+      { "type": "image", "src": "assets/img/gbg23-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg24",
+    "title": "CTGP キノコピークス Ver.1.1",
+    "type": "gbg",
+    "date": "2023/02/26",
+    "thumbnail": "assets/img/gbg24-1.webp",
+    "summary": "CTGPのキノコピークスを再現",
+    "description": "キノコピークスを再現しました。ドリフト、ミニターボ、ロケットスタート、ジャンプアクション、スピンターンできます！\nバージョンアップ内容:バグを修正した。テクスチャを一部変えた。作者記録を更新した。",
+
+    "info": {
+      "ゲームID": "G 006 FTJ W8P",
+      "ノードン数": "505 / 512",
+      "ワイヤー数": "720 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "CT"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg24-1.webp" },
+      { "type": "image", "src": "assets/img/gbg24-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg25",
+    "title": "CTGP キノコピークス 処理落ちしないバージョン",
+    "type": "gbg",
+    "date": "2023/02/26",
+    "thumbnail": "assets/img/gbg25-1.webp",
+    "summary": "CTGPのキノコピークスを再現",
+    "description": "キノコピークスを再現しました。ドリフト、ミニターボ、ロケットスタート、ジャンプアクション、スピンターンできます！\n外側の壁を消して、処理落ちしないようにしました。",
+
+    "info": {
+      "ゲームID": "G 004 V0N 8C0",
+      "ノードン数": "471 / 512",
+      "ワイヤー数": "661 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "CT"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg25-1.webp" },
+      { "type": "image", "src": "assets/img/gbg25-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg26",
+    "title": "はじプロドミノ #1",
+    "type": "gbg",
+    "date": "2023/05/06",
+    "thumbnail": "assets/img/gbg26-1.webp",
+    "summary": "はじプロでドミノ倒しが見られる",
+    "description": "はじプロでドミノを作りました。/n見るものなので操作は何もいらないです。",
+
+    "info": {
+      "ゲームID": "G 003 YL7 GL3",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "53 / 1024"
+    },
+    "tags": ["はじプロ", "ドミノ", "鑑賞作品"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg26-1.webp" },
+      { "type": "image", "src": "assets/img/gbg26-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg27",
+    "title": "SFC クッパじょう2",
+    "type": "gbg",
+    "date": "2023/05/14",
+    "thumbnail": "assets/img/gbg27-1.webp",
+    "summary": "SFC クッパじょう2を再現",
+    "description": "SFC クッパじょう2を再現しました。ドリフト、ミニターボ、ロケットスタート、ジャンプアクション、スピンターンできます！",
+
+    "info": {
+      "ゲームID": "G 007 F3M NK3",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "735 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "SFC"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg27-1.webp" },
+      { "type": "image", "src": "assets/img/gbg27-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg28",
+    "title": "N64 チョコマウンテン",
+    "type": "gbg",
+    "date": "2023/07/09",
+    "thumbnail": "assets/img/gbg28-1.webp",
+    "summary": "N64 チョコマウンテンを再現",
+    "description": "N64 チョコマウンテンを再現しました。ドリフト、ミニターボ、ロケットスタート、ジャンプアクション、スピンターンできます！\n150ccと200cc選択出来ます！",
+    "info": {
+      "ゲームID": "G 007 G3C 123",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "591 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "N64"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg28-1.webp" },
+      { "type": "image", "src": "assets/img/gbg28-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg29",
+    "title": "N64 チョコマウンテンR",
+    "type": "gbg",
+    "date": "2023/07/09",
+    "thumbnail": "assets/img/gbg29-1.webp",
+    "summary": "N64 チョコマウンテンの逆走バージョン",
+    "description": "N64 チョコマウンテンの逆走バージョンです。ドリフト、ミニターボ、ロケットスタート、ジャンプアクション、スピンターンできます！\n150ccと200cc選択出来ます！",
+    "info": {
+      "ゲームID": "G 008 3LM V8P",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "592 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "N64"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg29-1.webp" },
+      { "type": "image", "src": "assets/img/gbg29-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg30",
+    "title": "3Dヒトノードンサンプル",
+    "type": "gbg",
+    "date": "2023/07/23",
+    "thumbnail": "assets/img/gbg30-1.webp",
+    "summary": "ヒトノードンの3Dアクションのテンプレート",
+    "description": "ヒトノードンを操作する3Dアクションゲームのサンプルです。\n移動、ダッシュ、ジャンプ、カメラ操作ができます。\nカメラはカメラノードンではなくカメラ位置とカメラ注視点ノードンを使っています。",
+    "info": {
+      "ゲームID": "G 008 L81 NFK",
+      "ノードン数": "26 / 512",
+      "ワイヤー数": "28 / 1024"
+    },
+    "tags": ["はじプロ", "テンプレート"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg30-1.webp" },
+      { "type": "image", "src": "assets/img/gbg30-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg31",
+    "title": "はじプロドミノ #2",
+    "type": "gbg",
+    "date": "2023/07/26",
+    "thumbnail": "assets/img/gbg31-1.webp",
+    "summary": "はじプロでドミノ倒しが見られる",
+    "description": "はじプロでドミノを作りました。\n見るものなので操作は何もいらないです。",
+    "info": {
+      "ゲームID": "G 001 P7J FJY",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "47 / 1024"
+    },
+    "tags": ["はじプロ", "ドミノ", "鑑賞作品"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg31-1.webp" },
+      { "type": "image", "src": "assets/img/gbg31-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg32",
+    "title": "何落ちか計算",
+    "type": "gbg",
+    "date": "2023/08/01",
+    "thumbnail": "assets/img/gbg32-1.webp",
+    "summary": "自分と世界記録のタイムの差を計算",
+    "description": "マリオカートのタイムアタックなどでの自分の記録と世界記録(WR)を入力すると、自分のタイムが世界記録のタイムより何秒遅いかを自動で計算します。",
+    "info": {
+      "ゲームID": "G 003 G0B 7KK",
+      "ノードン数": "103 / 512",
+      "ワイヤー数": "139 / 1024"
+    },
+    "tags": ["はじプロ", "マリオカート", "ツール"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg32-1.webp" },
+      { "type": "image", "src": "assets/img/gbg32-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg33",
+    "title": "SFC レインボーロード",
+    "type": "gbg",
+    "date": "2023/08/13",
+    "thumbnail": "assets/img/gbg33-1.webp",
+    "summary": "SFC レインボーロードを再現",
+    "description": "SFC レインボーロードを再現しました。ドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！\nこのゲームは初めてテクスチャの自動描画ツールを使用した作品でもあります。",
+    "info": {
+      "ゲームID": "G 001 5LW HMB",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "731 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "SFC"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg33-1.webp" },
+      { "type": "image", "src": "assets/img/gbg33-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg34",
+    "title": "WiiCT レズウェイ",
+    "type": "gbg",
+    "date": "2023/08/27",
+    "thumbnail": "assets/img/gbg34-1.webp",
+    "summary": "WiiCTのレズウェイを再現",
+    "description": "マリオカートWiiのカスタムトラックのレズウェイを再現しました。ドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 001 9HY N6B",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "665 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "CT"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg34-1.webp" },
+      { "type": "image", "src": "assets/img/gbg34-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg35",
+    "title": "GBG アクアケイブ",
+    "type": "gbg",
+    "date": "2023/09/10",
+    "thumbnail": "assets/img/gbg35-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルのマリオカートコースです。ドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！ ",
+    "info": {
+      "ゲームID": "G 007 4B9 GXG",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "644 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg35-1.webp" },
+      { "type": "image", "src": "assets/img/gbg35-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg36",
+    "title": "クルマノードンのすり抜けバグ",
+    "type": "gbg",
+    "date": "2023/09/13",
+    "thumbnail": "assets/img/gbg36-1.webp",
+    "summary": "クルマノードンがモノをすり抜けるバグを発見",
+    "description": "クルマノードンが当たるはずのモノをすり抜けるバグを発見しました。\n壁にほぼ垂直にぶつかりながら右に行くと斜めのモノをすり抜けます。",
+    "info": {
+      "ゲームID": "G 006 42P L9R",
+      "ノードン数": "10 / 512",
+      "ワイヤー数": "1 / 1024"
+    },
+    "tags": ["はじプロ", "バグ"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg36-1.webp" },
+      { "type": "image", "src": "assets/img/gbg36-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg37",
+    "title": "#はじカーTA",
+    "type": "gbg",
+    "date": "2023/09/18",
+    "thumbnail": "assets/img/gbg37-1.webp",
+    "summary": "#はじカーTAの記録一覧",
+    "description": "まだ自分がTwitterのアカウントを持っていなかったときに、#はじカーTAというハッシュタグの内容を投稿したくてこのゲームにまとめて公開したものです。\n↓プログラム画面の自分メモに書いてある文章を以下に置いておきます。\nぶっちょのこどもべやは、リングの後の本が重なってるところ所に隙間があって、そこを進んでSMTを出すと向こう側まで渡れます。それを使って出した記録です。\nまた、バグもあり、一つ目のリングをバッグでふれて、そのままスタートまで戻ると周回判定になるグリッチがあります。この方法で1 :09.73を出しました。\n一つ目のリングのところで、ターボを溜めたまま左を向いて、リングに触れて上に上がる時に、リングの当たり判定があるところに当たると、なんかすごい飛び上がるので、そこでSMT解放すると、スタートラインまで届\n(続き)き、13秒くらいで周回判定になりました。これを3周連続でやれば、すごくタイムが早くなる(難しくてまだできてない)\n64マリオサーキットの99999ccのタイムは6.32\nチョコサーキットの隠しルートのタイムは14.62\nテレサレイクの1周目のタイムは36.17",
+    "info": {
+      "ゲームID": "G 005 T93 1H1",
+      "ノードン数": "15 / 512",
+      "ワイヤー数": "0 / 1024"
+    },
+    "tags": ["はじプロ", "マリオカート", "#はじカーTA"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg37-1.webp" },
+      { "type": "image", "src": "assets/img/gbg37-2.webp" },
+      { "type": "image", "src": "assets/img/gbg37-3.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description:1", "info", "media", "description"]
+  },
+  {
+    "id": "gbg38",
+    "title": "GBG サンドバレー",
+    "type": "gbg",
+    "date": "2023/10/01",
+    "thumbnail": "assets/img/gbg38-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルのマリオカートコースです。ドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 007 WRT GF5",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "820 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg38-1.webp" },
+      { "type": "image", "src": "assets/img/gbg38-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg39",
+    "title": "GBG ムーンライトオータムウェイ",
+    "type": "gbg",
+    "date": "2023/10/21",
+    "thumbnail": "assets/img/gbg39-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルのマリオカートコースです。夜空に浮かぶ月の下で走り抜けましょう。ドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 002 JLJ 9PP",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "664 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg39-1.webp" },
+      { "type": "image", "src": "assets/img/gbg39-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg40",
+    "title": "DS ピーチガーデン",
+    "type": "gbg",
+    "date": "2023/11/11",
+    "thumbnail": "assets/img/gbg40-1.webp",
+    "summary": "DS ピーチガーデンを再現",
+    "description": "DS ピーチガーデンを再現しました。草木がきれいな庭園のコースです。ドリフト、ミニターボ、ロケットスタートできます！",
+    "info": {
+      "ゲームID": "G 000 M1B 97P",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "666 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "DS"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg40-1.webp" },
+      { "type": "image", "src": "assets/img/gbg40-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg41",
+    "title": "N64 ヒュ〜ドロいけ",
+    "type": "gbg",
+    "date": "2023/12/02",
+    "thumbnail": "assets/img/gbg41-1.webp",
+    "summary": "N64 ヒュ〜ドロいけを再現",
+    "description": "N64 ヒュ〜ドロいけを再現しました。池の上の桟橋を走るコースです。ドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 004 F81 B33",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "701 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "N64"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg41-1.webp" },
+      { "type": "image", "src": "assets/img/gbg41-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg42",
+    "title": "GBG クリフサイドキノコ",
+    "type": "gbg",
+    "date": "2023/12/28",
+    "thumbnail": "assets/img/gbg42-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルのマリオカートコースです。トランポリンキノコがたくさん生えています。ドリフト、ミニターボ、ロケットスタート、ジャンプ アクションできます！",
+    "info": {
+      "ゲームID": "G 006 JP0 0N5",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "723 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg42-1.webp" },
+      { "type": "youtube", "id": "0I44ie53was" },
+      { "type": "image", "src": "assets/img/gbg42-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "media:2", "description", "info", "media"]
+  },
+  {
+    "id": "gbg43",
+    "title": "GBA クッパキャッスル1",
+    "type": "gbg",
+    "date": "2024/01/13",
+    "thumbnail": "assets/img/gbg43-1.webp",
+    "summary": "GBA クッパキャッスル1を再現",
+    "description": "GBA クッパキャッスル1を再現しました。\nドッスンもいる城のコースです。\nドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 005 3RK GVP",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "761 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "GBA"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg43-1.webp" },
+      { "type": "youtube", "id": "-u8aJO0nqcQ" },
+      { "type": "image", "src": "assets/img/gbg43-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "media:2", "description", "info", "media"]
+  },
+  {
+    "id": "gbg44",
+    "title": "GBA リバーサイドパーク",
+    "type": "gbg",
+    "date": "2024/02/03",
+    "thumbnail": "assets/img/gbg44-1.webp",
+    "summary": "GBA リバーサイドパークを再現",
+    "description": "GBA リバーサイドパークを再現しました。\n木が生い茂るジャングルを走り抜けましょう。\nコース終盤にはグライダーもあります。\nドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 000 YRC C1F",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "738 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "GBA"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg44-1.webp" },
+      { "type": "youtube", "id": "LOHG8woQ--U" },
+      { "type": "image", "src": "assets/img/gbg44-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "media:2", "description", "info", "media"]
+  },
+  {
+    "id": "gbg45",
+    "title": "WiiCT グランドアーカイブ",
+    "type": "gbg",
+    "date": "2024/02/17",
+    "thumbnail": "assets/img/gbg45-1.webp",
+    "summary": "WiiCTのグランドアーカイブを再現",
+    "description": "マリオカートWiiのカスタムトラックのグランドアーカイブを再現しました。大きな図書室の中を走るコースです。ドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！\nこのゲームは、はじプロ学園祭という企画用に作ったゲームです。",
+    "info": {
+      "ゲームID": "G 002 4XD R6C",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "683 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "CT"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg45-1.webp" },
+      { "type": "youtube", "id": "81WTaQIYXeQ" },
+      { "type": "image", "src": "assets/img/gbg45-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "media:2", "description", "info", "media"]
+  },
+  {
+    "id": "gbg46",
+    "title": "GBG スノーキャニオン",
+    "type": "gbg",
+    "date": "2024/03/23",
+    "thumbnail": "assets/img/gbg46-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルのマリオカートコースです。一面の銀世界になっているところを走り抜けます。ドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 008 0MY YFG",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "810 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg46-1.webp" },
+      { "type": "youtube", "id": "2evdW9fU-10" },
+      { "type": "image", "src": "assets/img/gbg46-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "media:2", "description", "info", "media"]
+  },
+  {
+    "id": "gbg47",
+    "title": "GBG ネイチャーアイランド",
+    "type": "gbg",
+    "date": "2024/05/17",
+    "thumbnail": "assets/img/gbg47-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルのマリオカートコースです。\n自然豊かな島と桟橋を走るコースで、周回ごとに走るルートが変わります。\nドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 002 9T7 3Y5",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "741 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg47-1.webp" },
+      { "type": "youtube", "id": "5kLPp_JOVGM" },
+      { "type": "image", "src": "assets/img/gbg47-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "media:2", "description", "info", "media"]
+  },
+  {
+    "id": "gbg48",
+    "title": "同じ楽器で違う音色を鳴らす仕組み",
+    "type": "gbg",
+    "date": "2024/06/05",
+    "thumbnail": "assets/img/gbg48-1.webp",
+    "summary": "楽器の音色を変える仕組みの解説",
+    "description": "同じ楽器のまま、音色を変える仕組みの説明です。",
+    "info": {
+      "ゲームID": "G 002 6WB F7B",
+      "ノードン数": "33 / 512",
+      "ワイヤー数": "25 / 1024"
+    },
+    "tags": ["はじプロ", "しくみ解説", "音"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg48-1.webp" },
+      { "type": "image", "src": "assets/img/gbg48-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg49",
+    "title": "GBG さきゅうのきょうこく",
+    "type": "gbg",
+    "date": "2024/06/15",
+    "thumbnail": "assets/img/gbg49-1.webp",
+    "summary": "マリオカートのオリジナルコース",
+    "description": "オリジナルのマリオカートコースです。\n一面に広がる砂漠を走りましょう。\nクリボーやパックンもいます。\nドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 005 2TJ VR1",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "930 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "オリジナルコース"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg49-1.webp" },
+      { "type": "youtube", "id": "Ie58Hr0Wnr8" },
+      { "type": "image", "src": "assets/img/gbg49-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "media:2", "description", "info", "media"]
+  },
+  {
+    "id": "gbg50",
+    "title": "ポケモン不思議のダンジョン 赤・青の救助隊 天空の塔 BGM",
+    "type": "gbg",
+    "date": "2024/07/05",
+    "thumbnail": "assets/img/gbg50-1.webp",
+    "summary": "ポケダンのBGMを再現",
+    "description": "ポケモン不思議のダンジョン 赤・青の救助隊の天空の塔のBGMを再現しました。\nAボタンで曲を再生します。\n効果音を楽器として使ったり、楽器の音色を変えて鳴らしたりしました。\nこの作品は、はじプロックフェス2024という企画に参加して演奏技術賞をもらった作品です。",
+    "info": {
+      "ゲームID": "G 003 VN5 B4F",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "1024 / 1024"
+    },
+    "tags": ["はじプロ", "ポケダン", "再現", "BGM", "GBA", "DS", "ノードン数とワイヤー数両方MAX"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg50-1.webp" },
+      { "type": "youtube", "id": "Nu3GKOIQ8-o" },
+      { "type": "image", "src": "assets/img/gbg50-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "media:2", "description", "info", "media"]
+  },
+  {
+    "id": "gbg51",
+    "title": "音色を変える仕組み2",
+    "type": "gbg",
+    "date": "2024/08/05",
+    "thumbnail": "assets/img/gbg51-1.webp",
+    "summary": "楽器の音色を変える仕組みの解説",
+    "description": "音で色々遊んでたら発見したので紹介\nこの仕組みを使えばはじプロで本来鳴らないような音を鳴らせます",
+    "info": {
+      "ゲームID": "G 003 F0J 88G",
+      "ノードン数": "24 / 512",
+      "ワイヤー数": "14 / 1024"
+    },
+    "tags": ["はじプロ", "しくみ解説", "音"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg51-1.webp" },
+      { "type": "image", "src": "assets/img/gbg51-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg52",
+    "title": "1-6-3 トレジャータウン",
+    "type": "gbg",
+    "date": "2024/08/09",
+    "thumbnail": "assets/img/gbg52-1.webp",
+    "summary": "ポケダン時闇空のトレジャータウンを再現",
+    "description": "ポケモン不思議のダンジョン時・闇・空の探検隊のトレジャータウンを再現しました。\n町の中を歩いたり、町にいるポケモンに話しかけたりできます。\n町から出るときはXボタンで出られます。\nこのゲームは、はじプロクエストという企画用に作ったゲームです。",
+    "info": {
+      "ゲームID": "G 003 842 RDR",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "760 / 1024"
+    },
+    "tags": ["はじプロ", "ポケダン", "再現", "DS"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg52-1.webp" },
+      { "type": "youtube", "id": "_UR7eax1BIw" },
+      { "type": "image", "src": "assets/img/gbg52-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg53",
+    "title": "32音色ピアノ",
+    "type": "gbg",
+    "date": "2024/09/04",
+    "thumbnail": "assets/img/gbg53-1.webp",
+    "summary": "32種類の音色を鳴らせるピアノ",
+    "description": "32種類の楽器の音が出せるピアノです。\n一部の楽器では、さらに細かく音色を変えられます。\nオクターブ切り替え機能付きです。",
+    "info": {
+      "ゲームID": "G 003 FYW PXX",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "1024 / 1024"
+    },
+    "tags": ["はじプロ", "ピアノ", "音", "ノードン数とワイヤー数両方MAX"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg53-1.webp" },
+      { "type": "youtube", "id": "rarXF7qcqbg" },
+      { "type": "image", "src": "assets/img/gbg53-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg54",
+    "title": "GBA スカイガーデン",
+    "type": "gbg",
+    "date": "2024/09/13",
+    "thumbnail": "assets/img/gbg54-1.webp",
+    "summary": "GBA スカイガーデンを再現",
+    "description": "GBA スカイガーデンを再現しました。\n雲の上を駆け抜けましょう。BGMも再現しました。\nドリフト、ミニターボ、ロケットスタート、ジャンプアクションできます！",
+    "info": {
+      "ゲームID": "G 002 XC5 9JP",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "887 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "GBA"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg54-1.webp" },
+      { "type": "youtube", "id": "hsy-3eXcc8R0" },
+      { "type": "image", "src": "assets/img/gbg54-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg55",
+    "title": "DS ルイージマンション",
+    "type": "gbg",
+    "date": "2024/10/11",
+    "thumbnail": "assets/img/gbg55-1.webp",
+    "summary": "DS ルイージマンションを再現",
+    "description": "DS ルイージマンションを再現しました。\n古い屋敷と暗い森の中を走り抜けましょう。\n150ccと200ccが選べます。\nさらに隠しモードとして99999ccも選べます。",
+    "info": {
+      "ゲームID": "G 007 B5K 52W",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "672 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "DS"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg55-1.webp" },
+      { "type": "youtube", "id": "pVZuOlODMrU" },
+      { "type": "image", "src": "assets/img/gbg55-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg56",
+    "title": "ミッションラン バックではしれ！",
+    "type": "gbg",
+    "date": "2024/10/11",
+    "thumbnail": "assets/img/gbg56-1.webp",
+    "summary": "DS ルイージマンションを再現",
+    "description": "マリオカートDSのミッションランのようなゲームを作りました。\nバックで屋敷の外まで走りましょう。\nにせアイテムボックスに触れるとアウトです。\nクリアすると、タイムに応じてランクが表示されます。",
+    "info": {
+      "ゲームID": "G 007 870 L2C",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "658 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "ミッションラン", "DS"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg56-1.webp" },
+      { "type": "image", "src": "assets/img/gbg56-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg57",
+    "title": "♪ほのぼの BGM再現",
+    "type": "gbg",
+    "date": "2024/11/15",
+    "thumbnail": "assets/img/gbg57-1.webp",
+    "summary": "ポケダンのBGMを再現",
+    "description": "ポケモン不思議のダンジョンのBGM「ほのぼの」を再現しました。\nパートごとに楽器をONOFFすることもできます。\nはじプロで本来鳴らないような音も使っています。",
+    "info": {
+      "ゲームID": "G 007 594 FDT",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "1024 / 1024"
+    },
+    "tags": ["はじプロ", "ポケダン", "再現", "BGM", "DS", "ノードン数とワイヤー数両方MAX"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg57-1.webp" },
+      { "type": "youtube", "id": "H3B4vR2zaio" },
+      { "type": "image", "src": "assets/img/gbg57-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg58",
+    "title": "WiiCT キノコピークスV2.0",
+    "type": "gbg",
+    "date": "2025/01/13",
+    "thumbnail": "assets/img/gbg58-1.webp",
+    "summary": "WiiCTのキノコピークスを再現",
+    "description": "マリカWiiのCTのキノコピークスを再現しました。\nたくさんのキノコの道を跳ねて進みましょう。\n落下しないように注意！",
+    "info": {
+      "ゲームID": "G 007 YNB R4Y",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "663 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "CT"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg58-1.webp" },
+      { "type": "youtube", "id": "yC9qKJMuuTw" },
+      { "type": "image", "src": "assets/img/gbg58-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg59",
+    "title": "SW2 マリオブラザーズサーキット",
+    "type": "gbg",
+    "date": "2025/06/05",
+    "thumbnail": "assets/img/gbg59-1.webp",
+    "summary": "マリカワールドのマリオブラザーズサーキットを再現",
+    "description": "マリオカートワールドの最初のコースを再現しました。\nSwitch2がなくてもはじプロがあれば遊べます！\nこのゲームはSwitch2やマリオカートワールドの発売日と同じ日に公開しました。",
+    "info": {
+      "ゲームID": "G 003 D0K 9PY",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "701 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "Switch2"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg59-1.webp" },
+      { "type": "youtube", "id": "eXl6nsB-awI" },
+      { "type": "image", "src": "assets/img/gbg59-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg60",
+    "title": "マリカーテンプレート MK Templete V4.6",
+    "type": "gbg",
+    "date": "2025/09/15",
+    "thumbnail": "assets/img/gbg60-1.webp",
+    "summary": "マリオカートのテンプレート",
+    "description": "ドリフトやジャンプアクション、チャージジャンプなどを再現しています！\nこのテンプレートを使えば誰でも簡単にマリカが作れます！\n自由に使ってください！\nプログラム画面にはテクスチャをたくさん用意しています！\nこれらのテクスチャも自由に使ってOKです！\nこのマリカーテンプレートの最新バージョンはV4.6です。\nバージョン履歴は以下のドキュメントから確認できます。",
+    "info": {
+      "ゲームID": "G 002 JKV 814",
+      "ノードン数": "458 / 512",
+      "ワイヤー数": "565 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "テンプレート"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg60-1.webp" },
+      { "type": "youtube", "id": "-LEH2vV2PPk" },
+      { "type": "image", "src": "assets/img/gbg60-2.webp" },
+      { "type": "image", "src": "assets/img/gbg60-3.webp" },
+      { "type": "image", "src": "assets/img/gbg60-4.webp" },
+      { "type": "image", "src": "assets/img/gbg60-5.webp" }
+    ],
+    "links": [{"label": "マリカーテンプレート　バージョン履歴", "url": "https://docs.google.com/document/d/10lUV1WM3kzrV16kZDDf9TzhIz1xWfNw-Cg_Ta1tVXDs/edit?tab=t.0#heading=h.z8snvfvkbcld"}],
+    "layout": ["tags", "media:1", "description:1", "description:2", "description:3", "info", "media:2", "media:3", "description:4", "description:5", "media", "description:6", "description:7", "links"]
+  },
+  {
+    "id": "gbg61",
+    "title": "DS モンテタウン",
+    "type": "gbg",
+    "date": "2025/12/28",
+    "thumbnail": "assets/img/gbg61-1.webp",
+    "summary": "DS モンテタウンを再現",
+    "description": "マリオカートDSのモンテタウンをはじプロで再現しました！\nモンテの像や動く橋も再現しています！\n\nコースのどこかにドットルイージが隠れているので探してみてね",
+    "info": {
+      "ゲームID": "G 008 BDN TX0",
+      "ノードン数": "512 / 512",
+      "ワイヤー数": "676 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "マリオカート", "再現", "DS"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg61-1.webp" },
+      { "type": "youtube", "id": "h_iAraa90LA" },
+      { "type": "image", "src": "assets/img/gbg61-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg62",
+    "title": "Beat Maker",
+    "type": "gbg",
+    "date": "2026/03/25",
+    "thumbnail": "assets/img/gbg62-1.webp",
+    "summary": "ドラムを打ち込んでリズムを再生できるシーケンサー",
+    "description": "ドラムパターンを打ち込んでリズムを再生できます。\n鳴らせる打楽器は全部で20種類で、テンポや拍子、言語などの設定を変えられます。",
+    "info": {
+      "ゲームID": "G 001 8LL VVT",
+      "ノードン数": "510 / 512",
+      "ワイヤー数": "800 / 1024"
+    },
+    "tags": ["はじプロ", "ツール", "音"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg62-1.webp" },
+      { "type": "youtube", "id": "xepDxYWTceI" },
+      { "type": "image", "src": "assets/img/gbg62-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "gbg101",
+    "title": "Switch本体の向きに合わせてモノを回転させるしくみ",
+    "type": "gbg",
+    "date": "2026/06/12",
+    "thumbnail": "assets/img/gbg101-1.webp",
+    "summary": "本体の向きに合わせて回転させるしくみの解説",
+    "description": "プログラミング画面にしくみの説明があります",
+    "info": {
+      "ゲームID": "G 000 J5D 29C",
+      "ノードン数": "53 / 512",
+      "ワイヤー数": "76 / 1024"
+    },
+    "tags": ["はじプロ", "しくみ解説"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg101-1.webp" },
+      { "type": "image", "src": "assets/img/gbg101-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "webapp01",
+    "title": "GBG Texture Converter",
+    "type": "webapp",
+    "date": "2026/06/25",
+    "thumbnail": "assets/img/webapp01.webp",
+    "summary": "画像をはじプロ仕様のドット絵に変換",
+    "description": "画像をはじプロ仕様のドット絵に変換できるツール「GBG Texture Converter」を公開しました！\n好きな画像を選択するだけで、画像を簡単にテクスチャノードンのパレットやサイズに合わせたドット絵に変換できます。\nさらに、テクスチャノードンのスクショからテクスチャのドット絵部分だけを切り抜いて保存することもできます。\n変換・抽出したドット絵は、画像として保存したり、それを参考にしてテクスチャを打ったり、自動描画ツールを使ってはじプロ内に取り込んだりできます。\n",
+    "info": {},
+    "tags": ["ツール", "はじプロ", "AI使用"],
+    "media": [
+      { "type": "image", "src": "assets/img/webapp01.webp" }
+    ],
+    "links": [{"label": "GBG Texture Converter", "url": "https://yossy-kun.github.io/GBG-Texture-Converter/"}],
+    "layout": ["tags", "description", "links", "media"]
+  },
+  {
+    "id": "gbg102",
+    "title": "10-second-challenge.ndnx",
+    "type": "gbg",
+    "date": "2026/07/20",
+    "thumbnail": "assets/img/gbg102-1.webp",
+    "summary": "10秒で止めるゲーム",
+    "description": "10秒ぴったりで止めるゲームです。10秒との差によって演出が変わります。\nこのゲームのプログラムはAIによって作成されました。",
+    "info": {
+      "ゲームID": "G 000 J5D 29C",
+      "ノードン数": "53 / 512",
+      "ワイヤー数": "76 / 1024"
+    },
+    "tags": ["はじプロ", "ゲーム", "AI使用"],
+    "media": [
+      { "type": "image", "src": "assets/img/gbg102-1.webp" },
+      { "type": "image", "src": "assets/img/gbg102-2.webp" }
+    ],
+    "links": [],
+    "layout": ["tags", "media:1", "description", "info", "media"]
+  },
+  {
+    "id": "nodegram01",
+    "title": "自作BGMテスト",
+    "type": "nodegram",
+    "date": "2026/08/09",
+    "thumbnail": "assets/img/nodegram01.webp",
+    "summary": "nodegramでのオリジナルBGMの試作",
+    "description": "nodegramでBGMを作ってみた（オリジナル曲）\n再生、一時停止、曲の先頭に移動、パートごとのオンオフができる",
+    "info": {},
+    "tags": ["nodegram", "BGM", "音"],
+    "media": [
+      { "type": "x", "url": "https://x.com/yossy_kun_/status/2086338361703510256?a=O0EOvHsLgOBuRnMs-6c" }
+    ],
+    "links": [{"label": "自作BGMテスト (nodegram)", "url": "https://daisuqe.github.io/nodegram/?url=https://www.dropbox.com/scl/fi/mr1ceg3ujxn0i8eu483if/kyoku_test-1.json?rlkey=8weugjzg0n6bgxk0qdq47m4ht&st=7g8dnvk3&dl=0"}],
+    "layout": ["tags", "description", "info", "links", "media"]
+  },
+  {
+    "id": "nodegram02",
+    "title": "オリジナル曲(ピアノロール表示付き)",
+    "type": "nodegram",
+    "date": "2026/08/29",
+    "thumbnail": "assets/img/nodegram02.webp",
+    "summary": "ピアノロール付きのオリジナルBGM",
+    "description": "nodegramで作ったオリジナル曲。ピアノロール表示付き。\n楽器ごとのミュート/ソロの切り替え、再生位置の移動などもできます。",
+    "info": {
+      "ノードン数": "636 / ∞",
+      "ワイヤー数": "653 / ∞",
+      "ファイル名": "Dminor_kyoku_456_6451.json",
+      "ファイルサイズ": "2.8 MB"
+    },
+    "tags": ["nodegram", "BGM", "音"],
+    "media": [
+      { "type": "x", "url": "https://x.com/yossy_kun_/status/2093684192282624336?a=-LtVs1645aROrVocHmA" }
+    ],
+    "links": [{"label": "オリジナル曲(ピアノロール表示付き) (nodegram)", "url": "https://daisuqe.github.io/nodegram/?url=https://www.dropbox.com/scl/fi/auifz6mo6qxen06mvvpex/Dminor_kyoku_456_6451.json?rlkey=t5ak6g7uqg63z6s9kzjem2r4z&st=tusp2nod&dl=0"}],
+    "layout": ["tags", "description", "info", "links", "media"]
+  },
+  {
+    "id": "nodegram03",
+    "title": "音声再生のテスト",
+    "type": "nodegram",
+    "date": "2026/09/06",
+    "thumbnail": "assets/img/nodegram03.webp",
+    "summary": "フーリエ変換で音声を再生",
+    "description": "nodegramで音声を再生してみました。\nフーリエ変換の仕組みを使って、サイン波の音(SoundノードのOrganの音色)を16個重ねて1/60秒ごとにそれぞれのサイン波の高さと音量を変えて鳴らしています。",
+    "info": {},
+    "tags": ["nodegram", "音"],
+    "media": [
+      { "type": "x", "url": "https://x.com/yossy_kun_/status/2096573032777277862?a=xu1gacSbB1VICKLA8ik" }
+    ],
+    "links": [{"label": "音声再生のテスト (nodegram)", "url": "https://daisuqe.github.io/nodegram/?url=https://www.dropbox.com/scl/fi/wemv4eefe23umld46jead/onseitest-1.ngz?rlkey=46t7jyl7mzchjcy1tjqk9inyr&st=b6dhjm3p&dl=0"}],
+    "layout": ["tags", "description", "info", "links", "media"]
+  },
+  {
+    "id": "nodegram04",
+    "title": "ドミノ倒し",
+    "type": "nodegram",
+    "date": "2026/09/23",
+    "thumbnail": "assets/img/nodegram04.webp",
+    "summary": "シンプルなドミノ倒し",
+    "description": "nodegramで簡単なドミノ倒しを作ってみました。\n謎にライト/ダークモード切り替えにも対応しています。",
+    "info": {
+      "ノードン数": "676",
+      "ワイヤー数": "670"
+    },
+    "tags": ["nodegram", "ドミノ", "鑑賞作品"],
+    "media": [
+      { "type": "image", "src": "assets/img/nodegram04.webp" }
+    ],
+    "links": [{"label": "ドミノ倒し (nodegram)", "url": "https://daisuqe.github.io/nodegram/?url=https://www.dropbox.com/scl/fi/otxhmz7zfd442go5zgebn/dominotest.ngz?rlkey=ww1d20222djh2ewn8zu6rhpn7&st=8py50kid&dl=0"}],
+    "layout": ["tags", "description", "info", "links", "media"]
+  },
+  {
+    "id": "nodegram05",
+    "title": "時計アプリ的なもの",
+    "type": "nodegram",
+    "date": "2026/10/24",
+    "thumbnail": "assets/img/nodegram05-1.webp",
+    "summary": "アナログ・デジタル時計を表示",
+    "description": "時刻を設定するとアナログ・デジタル時計が表示されます。\n数字のフォントも変えられます。",
+    "info": {
+      "ノードン数": "676",
+      "ワイヤー数": "670",
+      "ファイルサイズ (ngz)": "664 KB",
+      "ファイルサイズ (json)": "74.4 MB",
+      "バージョン": "1.0"
+    },
+    "tags": ["nodegram", "ツール"],
+    "media": [
+      { "type": "image", "src": "assets/img/nodegram05-1.webp" },
+      { "type": "image", "src": "assets/img/nodegram05-2.webp" }
+    ],
+    "links": [{"label": "時計アプリ的なもの (nodegram)", "url": "https://daisuqe.github.io/nodegram/?url=https://www.dropbox.com/scl/fi/t69k9vgpc85icico8tmfv/ClockApp.ngz?rlkey=006v11tj4hskng5edxkm8whas&st=bdcf83kr&dl=0"}],
+    "layout": ["tags", "media:1", "description", "info", "links", "media"]
+  },
+  {
+    "id": "nodegram06",
+    "title": "なめらかにタッチでスクロールできる仕組み",
+    "type": "nodegram",
+    "date": "2026/10/26",
+    "thumbnail": "assets/img/nodegram06.webp",
+    "summary": "タッチスクロールの仕組みを自作",
+    "description": "スマホでページをおくるときの慣性スクロールの動きを自作しました。\nNode Editorに仕組みの説明があります。",
+    "info": {},
+    "tags": ["nodegram", "しくみ解説"],
+    "media": [{ "type": "x", "url": "https://x.com/yossy_kun_/status/2114636445633884493" }],
+    "links": [{"label": "なめらかにタッチでスクロールできる仕組み (nodegram)", "url": "https://daisuqe.github.io/nodegram/?url=https://www.dropbox.com/scl/fi/ylra5uclgrx0hszw91n8e/scrollsasetaine.ngz?rlkey=jmtpyk27gw0955xhbvuiodgnd&st=ntcsu9jv&dl=0"}],
+    "layout": ["tags", "description", "info", "links", "media"]
+  },
+  {
+    "id": "music01",
+    "title": "青空とそよ風",
+    "type": "music",
+    "date": "2026/11/20",
+    "thumbnail": "assets/img/music01.webp",
+    "summary": "草原や青空をイメージした、爽やかで明るい曲",
+    "description": "草原や青空をイメージした、爽やかで明るい感じの曲です。",
+    "info": {
+      "テンポ": "140 BPM",
+      "拍子": "4/4",
+      "キー": "変イ長調 (A♭ Major)",
+      "使用DAW": "Cubasis 3"
+    },
+    "tags": ["BGM", "明るい"],
+    "media": { "type": "youtube", "id": "iBl5L6Opiik" },
+    "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/1sYTfA94rkdR32G1wD4hYEB9gY1dzMx_9?usp=sharing", "track": "download"}],
+    "layout": ["tags", "media:1", "description", "info", "media", "links"]
+  },
+  {
+    "id": "music02",
+    "title": "風を越えて",
+    "type": "music",
+    "date": "2026/11/20",
+    "thumbnail": "assets/img/music02.webp",
+    "summary": "疾走感と哀愁のある曲",
+    "description": "疾走感と哀愁のある、冒険を感じるかっこいい曲です。",
+    "info": {
+      "テンポ": "140 BPM",
+      "拍子": "4/4",
+      "キー": "変ロ短調 (B♭ Minor)",
+      "使用DAW": "GarageBand"
+    },
+    "tags": ["BGM", "疾走感", "かっこいい"],
+    "media": { "type": "youtube", "id": "P0N5Ya3ph5E" },
+    "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/1EhIo0D2mcy7tG5hP1om0Z8yUWQx95398?usp=sharing", "track": "download"}],
+    "layout": ["tags", "media:1", "description", "info", "media", "links"]
+  },
+  {
+    "id": "music03",
+    "title": "ピクニック日和",
+    "type": "music",
+    "date": "2026/11/20",
+    "thumbnail": "assets/img/music03.webp",
+    "summary": "ワクワクを感じる明るい曲",
+    "description": "ワクワク感のある明るい曲を作りました。",
+    "info": {
+      "テンポ": "138 BPM",
+      "拍子": "4/4",
+      "キー": "ヘ長調 (F Major)",
+      "使用DAW": "GarageBand"
+    },
+    "tags": ["BGM", "明るい"],
+    "media": { "type": "youtube", "id": "lkSDlPE8K4Q" },
+    "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/1oOcxlsLUqoEWTQa2FmPJCKrIB2D7HUPd?usp=sharing", "track": "download"}],
+    "layout": ["tags", "media:1", "description", "info", "media", "links"]
+  },
+  {
+    "id": "music04",
+    "title": "トロピカルハーバー",
+    "type": "music",
+    "date": "2026/11/28",
+    "thumbnail": "assets/img/music04.webp",
+    "summary": "夏の海辺の、楽しく爽やかな雰囲気の曲",
+    "description": "夏を感じる明るい曲を作りました！",
+    "info": {
+      "テンポ": "117 BPM",
+      "拍子": "4/4",
+      "キー": "ハ長調 (C Major)",
+      "使用DAW": "GarageBand"
+    },
+    "tags": ["BGM", "明るい", "楽しい", "夏", "海"],
+    "media": { "type": "youtube", "id": "0zx0HZkeKIs" },
+    "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/1BaYL1aYsoI1tAvB1QsvPiaEz1GVSrckr?usp=sharing", "track": "download"}],
+    "layout": ["tags", "media:1", "description", "info", "media", "links"]
+  },
+  {
+    "id": "music05",
+    "title": "トイボックス",
+    "type": "music",
+    "date": "2026/12/05",
+    "thumbnail": "assets/img/music05.webp",
+    "summary": "楽しく可愛い感じの曲",
+    "description": "おもちゃのようなイメージの明るくてかわいい雰囲気の曲です。",
+    "info": {
+      "テンポ": "147 BPM",
+      "拍子": "4/4",
+      "キー": "ヘ長調 (F Major)",
+      "使用DAW": "GarageBand"
+    },
+    "tags": ["BGM", "明るい", "楽しい", "可愛い"],
+    "media": { "type": "youtube", "id": "eujk_U4-ieQ" },
+    "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/1AUO1ZMV7R9Osbriv0wlF7NmmHoIYrRAX?usp=sharing", "track": "download"}],
+    "layout": ["tags", "media:1", "description", "info", "media", "links"]
+  },
+  {
+    "id": "music06",
+    "title": "Midnight",
+    "type": "music",
+    "date": "2026/12/12",
+    "thumbnail": "assets/img/music06.webp",
+    "summary": "少し不思議な夜の雰囲気の曲",
+    "description": "夜をイメージした、少し不思議な雰囲気のかっこいい曲を作りました。",
+    "info": {
+      "テンポ": "96 BPM",
+      "拍子": "4/4",
+      "キー": "嬰ハ短調 (C# Minor)",
+      "使用DAW": "GarageBand"
+    },
+    "tags": ["BGM", "夜", "かっこいい", "不思議"],
+    "media": { "type": "youtube", "id": "kvrvQl8odXc" },
+    "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/13CKyHAtuoNPkquvwsRcxreHuQrVYlD1B?usp=sharing", "track": "download"}],
+    "layout": ["tags", "media:1", "description", "info", "media", "links"]
+  }
+]
