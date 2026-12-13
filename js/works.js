@@ -327,12 +327,22 @@ async function initList() {
 
 /* ---------- トップページ: 最新の作品とジャンルのカード ---------- */
 const LATEST_COUNT = 4; // 「最新の作品」に出す件数
+const PICKUP_COUNT = 4; // 「ピックアップ」に出す件数(works.json で "pickup": true を付けた作品を、新しい順に)
 
 async function initTop() {
   const latestBox = document.getElementById("top-latest");
   const genresBox = document.getElementById("top-genres");
+  const pickupBox = document.getElementById("top-pickup");
   try {
     const { works, types } = await loadAll(); // 新しい順
+
+    if (pickupBox) {
+      const picked = works.filter((w) => w.pickup === true).slice(0, PICKUP_COUNT);
+      if (picked.length) {
+        pickupBox.replaceChildren(...picked.map(makeCard));
+        pickupBox.closest("section").hidden = false; // 1件もなければ、欄ごと非表示のまま
+      }
+    }
 
     if (latestBox) {
       latestBox.replaceChildren(
@@ -480,6 +490,16 @@ function makeLinks(links, work) {
     li.appendChild(a);
     ul.appendChild(li);
   });
+  // BGMのダウンロードリンクがあるときは、楽曲規約への案内を下に付ける
+  if (work && work.type === "music" && links.some((l) => l.track === "download")) {
+    const wrap = el("div", "ext-links-wrap");
+    const note = el("p", "download-note");
+    const tl = el("a", "link", "楽曲規約");
+    tl.href = "terms.html";
+    note.append("ダウンロードして使う前に、", tl, "をご確認ください。");
+    wrap.append(ul, note);
+    return wrap;
+  }
   return ul;
 }
 
@@ -508,11 +528,10 @@ async function copyText(text) {
 }
 
 function makeShare(w) {
-  // 共有するURLは、この作品のページ(work.html?id=…)だけにそろえる
-  const u = new URL(location.href);
-  u.search = "?id=" + encodeURIComponent(w.id);
-  u.hash = "";
-  const url = u.toString();
+  // 共有するURLは、作品ごとのシェア用ページ(s/作品ID.html)にする。
+  // カード(OGP)の情報を持ち、開くとすぐ work.html?id=… に移動する。公開時に GitHub Actions が自動で作る
+  // (手元で file:// などで開いているときは、まだ無いので動かない)
+  const url = new URL("s/" + encodeURIComponent(w.id) + ".html", location.href).href;
 
   const row = el("div", "share-row");
   row.setAttribute("aria-live", "polite");

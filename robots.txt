@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yossy-kun.github.io/sitemap.xml

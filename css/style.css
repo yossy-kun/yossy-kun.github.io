@@ -228,7 +228,7 @@ a { color: inherit; text-decoration: none; }
 .work-detail .link-list { margin-top: 20px; }
 
 /* ===== 作品の画像・情報 ===== */
-.work-image { display: block; max-width: 100%; height: auto; margin: 8px 0 20px; border-radius: var(--radius); }
+.work-image { display: block; width: auto; max-width: 100%; height: auto; max-height: min(70vh, 560px); margin: 8px auto 20px; border-radius: var(--radius); } /* 縦長画像は高さを抑えて中央に表示 */
 .info-list { margin: 0 0 20px; padding: 0; border-top: 1px solid var(--border); }
 .info-row { display: flex; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
 .info-row dt { flex: 0 0 7em; color: var(--muted); }
@@ -371,6 +371,9 @@ a { color: inherit; text-decoration: none; }
 .ext-label { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
 .ext-links a[target="_blank"] .ext-label::after { content: "↗"; display: inline-block; margin-left: 4px; font-size: 0.85em; }
 .ext-links a:hover .ext-label { text-decoration-thickness: 2px; }
+/* BGMのダウンロードリンクの下の、楽曲規約への案内 */
+.download-note { margin: 10px 0 0; font-size: 0.85rem; color: var(--muted); }
+.download-note .link { word-break: normal; }
 
 /* ===== Xの投稿の埋め込み ===== */
 .work-x { margin: 0 0 20px; }
@@ -474,3 +477,30 @@ a { color: inherit; text-decoration: none; }
 .text-link { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
 .text-link::after { content: "↗"; display: inline-block; margin-left: 3px; font-size: 0.85em; }
 .text-link:hover { text-decoration-thickness: 2px; }
+
+/* ===== 広い画面での作品一覧: 左に絞り込み、右に作品 (works.html の <body class="page-works"> だけ) ===== */
+@media (min-width: 1024px) {
+  .page-works .container { max-width: 1160px; }
+  .page-works main .section {
+    display: grid;
+    grid-template-columns: 320px minmax(0, 1fr);
+    column-gap: 32px;
+    align-items: start;
+  }
+  .page-works .page-title { grid-column: 1 / -1; }
+  .page-works #work-controls {
+    grid-column: 1;
+    grid-row: 2 / span 2;
+    position: sticky;
+    top: 76px; /* ヘッダーの下 */
+    max-height: calc(100vh - 92px);
+    overflow-y: auto;
+    transition: top 0.25s ease;
+  }
+  /* ヘッダーが隠れているときは、上に詰める */
+  .page-works:has(.site-header.is-hidden) #work-controls { top: 16px; max-height: calc(100vh - 32px); }
+  .page-works #work-list { grid-column: 2; grid-row: 2; }
+  .page-works #work-more { grid-column: 2; grid-row: 3; }
+  /* 狭い左の列では、検索欄と並び替えを縦に並べる */
+  .page-works .search-row { flex-direction: column; gap: 8px; }
+}
