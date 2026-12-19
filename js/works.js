@@ -590,12 +590,39 @@ function buildSections(w) {
   };
 }
 
+// layout の1項目の書き方: 項目[:番号][:fold または :fold-open][|見出し]
+//   例: "description" / "media:2" / "info:fold|詳しい情報" / "media:2:fold-open|おまけの画像"
+//   fold を付けると折りたたみ(最初は閉じる)、fold-open は折りたたみ(最初は開く)。見出しは fold のときだけ使われる
+const FOLD_TITLES = { description: "説明", media: "メディア", info: "情報", tags: "タグ", links: "リンク" };
+function parseLayoutEntry(entry) {
+  const [head, ...rest] = String(entry).split("|");
+  const [name, ...opts] = head.split(":");
+  const r = { name: name.trim(), num: undefined, fold: null, title: rest.join("|").trim() };
+  opts.forEach((o) => {
+    const t = o.trim();
+    if (/^\d+$/.test(t)) r.num = t;
+    else if (t === "fold" || t === "fold-open") r.fold = t;
+    else console.warn("layout: 使えない指定です: " + entry);
+  });
+  return r;
+}
+
+// 折りたたみ(アコーディオン)。ブラウザ標準の <details> を使う
+function makeFold(title, nodes, open) {
+  const d = el("details", "fold");
+  if (open) d.open = true;
+  const body = el("div", "fold-body");
+  body.append(...nodes);
+  d.append(el("summary", "", title), body);
+  return d;
+}
+
 function buildBody(w) {
   const sections = buildSections(w);
   const taken = {};
   const nodes = [];
   (w.layout || DEFAULT_LAYOUT).forEach((entry) => {
-    const [name, num] = String(entry).split(":");
+    const { name, num, fold, title } = parseLayoutEntry(entry);
     const sec = sections[name];
     if (!sec) {
       console.warn("layout: 不明な項目です: " + entry);
@@ -615,7 +642,9 @@ function buildBody(w) {
       picked = [sec.items[i]];
       used.add(i);
     }
-    nodes.push(...sec.render(picked));
+    let out = sec.render(picked);
+    if (fold && out.length) out = [makeFold(title || FOLD_TITLES[name], out, fold === "fold-open")];
+    nodes.push(...out);
   });
   return nodes;
 }
@@ -645,6 +674,15 @@ function makeNeighbors(w, works) {
   nav.setAttribute("aria-label", "同じジャンルの前後の作品");
   nav.append(slot(newer, "\u2190 新しい作品", "prev"), slot(older, "古い作品 \u2192", "next")); // 左: 新しい作品 / 右: 古い作品
   return nav;
+}
+
+// 「ランダムな作品へ」のリンク(いま見ている作品は選ばれないよう、exclude で渡す)
+function makeRandomLink(w) {
+  const p = el("p", "random-wrap");
+  const a = el("a", "more-link", "ランダムな作品へ \u2192");
+  a.href = "random.html?exclude=" + encodeURIComponent(w.id);
+  p.appendChild(a);
+  return p;
 }
 
 // 共通のタグが多い作品(最大4件)。そのジャンルのほとんどの作品についているタグは手がかりにならないので無視する
@@ -709,6 +747,7 @@ async function initDetail() {
     if (neighbors) parts.push(neighbors);
     const related = makeRelated(w, works);
     if (related) parts.push(related);
+    parts.push(makeRandomLink(w));
 
     box.replaceChildren(...parts);
   } catch (err) {
@@ -719,3 +758,20 @@ async function initDetail() {
 if (document.getElementById("work-list")) initList();
 if (document.getElementById("top-latest") || document.getElementById("top-genres")) initTop();
 if (document.getElementById("work-detail")) initDetail();
+
+// random.html: 作品をランダムに1つ選んで、その作品ページへ移動する(戻るボタンで、この中継ページに戻らないよう replace)
+async function initRandom() {
+  const msg = document.getElementById("random-redirect");
+  try {
+    const { works } = await loadAll();
+    const ex = new URLSearchParams(location.search).get("exclude");
+    const pool = works.filter((w) => w.id !== ex);
+    const list = pool.length ? pool : works;
+    if (!list.length) throw new Error("作品がありません");
+    const w = list[Math.floor(Math.random() * list.length)];
+    location.replace("work.html?id=" + encodeURIComponent(w.id));
+  } catch (e) {
+    msg.textContent = "作品を読み込めませんでした。時間をおいて、もう一度お試しください。";
+  }
+}
+if (document.getElementById("random-redirect")) initRandom();
