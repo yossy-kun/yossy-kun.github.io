@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ランダムな作品へ | YOSSY Garage</title>
+  <meta name="robots" content="noindex">
+  <!-- 作品をランダムに選んで、その作品ページへ移動する中継ページ(移動先のページで閲覧が数えられるので、ここでは数えない) -->
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js"></script>
+  <script src="js/analytics.js" data-manual></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-title" href="index.html">YOSSY Garage</a>
+      <nav class="site-nav" aria-label="メインメニュー">
+        <a href="index.html">Home</a>
+        <a href="works.html">Works</a>
+        <a href="about.html">About</a>
+        <a href="terms.html">楽曲規約</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <p id="random-redirect" class="notice">ランダムな作品を選んでいます…</p>
+      <noscript><p class="notice">JavaScriptが無効のため移動できません。<a class="link" href="works.html">作品一覧</a>からお探しください。</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; 2026 YOSSY Garage</small>
+    </div>
+  </footer>
+
+  <script src="js/works.js"></script>
+</body>
+</html>
