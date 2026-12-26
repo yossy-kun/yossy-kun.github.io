@@ -1656,5 +1656,24 @@
     "media": { "type": "youtube", "id": "dPI5HkDPzUQ" },
     "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/1j26FyCmwfZktZXFcv1I6_O9TQR7-b7kC?usp=sharing", "track": "download"}],
     "layout": ["tags", "media:1", "description", "info", "media", "links"]
+  },
+  {
+    "id": "music08",
+    "title": "Mystic Illusion",
+    "type": "music",
+    "date": "2026/12/26",
+    "thumbnail": "assets/img/music08.webp",
+    "summary": "神秘的で落ち着いた曲",
+    "description": "神秘的で幻想的な雰囲気のゆったりとした曲です。",
+    "info": {
+      "テンポ": "128 BPM",
+      "拍子": "4/4",
+      "キー": "ハ長調 (C Minor)",
+      "使用DAW": "Cubasis 3"
+    },
+    "tags": ["BGM", "明るい", "神秘的"],
+    "media": { "type": "youtube", "id": "kkccjTq8ctc" },
+    "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/1XNpfDtd3Mjl386PaDfMw5XycuVCpryNm?usp=sharing", "track": "download"}],
+    "layout": ["tags", "media:1", "description", "info", "media", "links"]
   }
 ]
