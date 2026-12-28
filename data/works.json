@@ -1675,5 +1675,21 @@
     "media": { "type": "youtube", "id": "kkccjTq8ctc" },
     "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/1XNpfDtd3Mjl386PaDfMw5XycuVCpryNm?usp=sharing", "track": "download"}],
     "layout": ["tags", "media:1", "description", "info", "media", "links"]
+  },
+  {
+    "id": "webapp02",
+    "title": "GBG Pixel Text Generator",
+    "type": "webapp",
+    "date": "2026/12/28",
+    "thumbnail": "assets/img/webapp02.webp",
+    "summary": "はじプロ用のドット文字テクスチャを作成",
+    "description": "はじプロ用のドット文字テクスチャを作成できるWebツール「GBG Pixel Text Generator」を公開しました！\n・テキストを入力してドット文字の画像を作成\n・美咲ゴシックを含む約70種類のドットフォントを内蔵\n・カラーパレットやテクスチャの仕様は はじプロ準拠",
+    "info": {},
+    "tags": ["ツール", "はじプロ", "AI使用"],
+    "media": [
+      { "type": "image", "src": "assets/img/webapp02.webp" }
+    ],
+    "links": [{"label": "GBG Pixel Text Generatorを開く", "url": "https://yossy-kun.github.io/GBG-Pixel-Text-Generator/"}, {"label": "GitHubリンク", "url": "https://github.com/yossy-kun/GBG-Pixel-Text-Generator"}],
+    "layout": ["tags", "description", "links", "media"]
   }
 ]
