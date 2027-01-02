@@ -1691,5 +1691,24 @@
     ],
     "links": [{"label": "GBG Pixel Text Generatorを開く", "url": "https://yossy-kun.github.io/GBG-Pixel-Text-Generator/"}, {"label": "GitHubリンク", "url": "https://github.com/yossy-kun/GBG-Pixel-Text-Generator"}],
     "layout": ["tags", "description", "links", "media"]
+  },
+  {
+    "id": "music09",
+    "title": "サンセットリバー",
+    "type": "music",
+    "date": "2027/01/02",
+    "thumbnail": "assets/img/music09.webp",
+    "summary": "テンポの良い明るい曲",
+    "description": "夕暮れの川をイメージした、明るくテンポの良い曲です。",
+    "info": {
+      "テンポ": "106 BPM",
+      "拍子": "4/4",
+      "キー": "変ロ長調 (B♭ Minor)",
+      "使用DAW": "Cubasis 3"
+    },
+    "tags": ["BGM", "明るい"],
+    "media": { "type": "youtube", "id": "HxWV8P274VI" },
+    "links": [{"label": "音源をダウンロード (Google Drive)", "url": "https://drive.google.com/drive/folders/1tB1WdMkqfYYUoWbT_2Mm8cZgeAwXB3_Q?usp=drive_link", "track": "download"}],
+    "layout": ["tags", "media:1", "description", "info", "media", "links"]
   }
 ]
